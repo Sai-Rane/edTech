@@ -1,0 +1,17 @@
+.nav-wrp{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-left-wrp{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-rgt-wrp{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
