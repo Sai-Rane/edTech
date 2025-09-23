@@ -1,5 +1,6 @@
 import React from "react";
 import { useForm } from "react-hook-form";
+import toast from "react-hot-toast";
 import { Link } from "react-router-dom";
 import "./Login.css";
 
@@ -8,12 +9,14 @@ const Login = () => {
     register,
     handleSubmit,
     formState: { errors },
+    reset,
   } = useForm();
   const onSubmit = (data) => {
     // Store credentials in localStorage (note: avoid this in production for security reasons)
     localStorage.setItem("email", data.email);
     localStorage.setItem("password", data.password);
-    console.log("Credentials saved to localStorage", data);
+    toast.success("Logged in successfully!");
+    reset();
   };
   return (
     <div className="login-wrp">

@@ -13,15 +13,14 @@ const Footer = () => {
           </div>
           <h4 className="subscribe-title">Subscribe</h4>
           <p className="subscribe-desc">
-            Subscribe for the latest courses, tips, and updates. Join our learning
-            community today!
+            Subscribe for the latest courses, tips, and updates. Join our
+            learning community today!
           </p>
           <form
             className="subscribe-form"
             onSubmit={(e) => {
               e.preventDefault();
               const email = new FormData(e.currentTarget).get("email");
-              console.log("Subscribed:", email);
             }}
           >
             <input
@@ -37,19 +36,33 @@ const Footer = () => {
         <div className="footer-col">
           <h4>ClassIQ Business</h4>
           <ul>
-            <li><a href="#">Teach on ClassIQ</a></li>
-            <li><a href="#">Teaching Tools</a></li>
-            <li><a href="#">ClassIQ app</a></li>
-            <li><a href="#">Contact us</a></li>
+            <li>
+              <a href="#">Teach on ClassIQ</a>
+            </li>
+            <li>
+              <a href="#">Teaching Tools</a>
+            </li>
+            <li>
+              <a href="#">ClassIQ app</a>
+            </li>
+            <li>
+              <a href="#">Contact us</a>
+            </li>
           </ul>
         </div>
 
         <div className="footer-col">
           <h4>Careers</h4>
           <ul>
-            <li><a href="#">Blog</a></li>
-            <li><a href="#">Affiliate</a></li>
-            <li><a href="#">Support</a></li>
+            <li>
+              <a href="#">Blog</a>
+            </li>
+            <li>
+              <a href="#">Affiliate</a>
+            </li>
+            <li>
+              <a href="#">Support</a>
+            </li>
           </ul>
         </div>
       </div>
@@ -57,19 +70,36 @@ const Footer = () => {
       <hr className="footer-divider" />
 
       <div className="footer-bottom">
-        <div className="copyright">
-          © 2024 ClassIQ. All rights reserved.
-        </div>
+        <div className="copyright">© 2024 ClassIQ. All rights reserved.</div>
         <div className="socials">
-          <a href="#" aria-label="Instagram" className="social-btn">{/* camera icon */}
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <a href="#" aria-label="Instagram" className="social-btn">
+            {/* camera icon */}
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
               <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
               <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
               <line x1="17.5" y1="6.5" x2="17.5" y2="6.5"></line>
             </svg>
           </a>
           <a href="#" aria-label="X" className="social-btn">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
               <path d="M4 4l16 16M20 4L4 20" />
             </svg>
           </a>
