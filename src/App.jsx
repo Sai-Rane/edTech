@@ -1,7 +1,9 @@
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 import "./App.css";
 import Body from "./components/Body/Body";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Login from "./components/Login/Login";
+import Signup from "./components/Signup/Signup";
+import Courses from "./components/Courses/Courses";
 
 function App() {
   return (
@@ -10,7 +12,8 @@ function App() {
         <Routes>
           <Route path="/" element={<Body />}>
             <Route path="/login" element={<Login />} />
-            <Route path="/signup" element={<div>Sign up</div>} />
+            <Route path="/signup" element={<Signup />} />
+            <Route path="/courses" element={<Courses />} />
           </Route>
         </Routes>
       </BrowserRouter>

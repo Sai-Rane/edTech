@@ -1,12 +1,58 @@
-# React + Vite
+# ClassIQ – EdTech React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple EdTech front-end built with Vite + React. It includes a landing layout with a navbar and footer, authentication screens, and a courses listing page. Styling is done with plain CSS and the global font is Poppins (via Google Fonts).
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Routing** with `react-router-dom` (`/`, `/login`, `/signup`, `/courses`)
+- **Layout** via `Body` with persistent `Navbar` and conditional `Footer` (hidden on `/login` and `/signup`)
+- **Auth Forms** using `react-hook-form` with validation messages
+- **Courses** list rendered from a data object in `src/utils/CoursesObject.js`
+- **Responsive UI** for Login and Footer, consistent design tokens (colors, spacing)
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React + Vite**
+- **react-router-dom** for client routing
+- **react-hook-form** for form handling
+- **Plain CSS** modules per component
+- **Google Fonts**: Poppins (weights 400/500/600/700)
+
+## Project Structure
+
+```
+src/
+  assets/images/              # Logos and course images
+  components/
+    Body/Body.jsx             # Layout wrapper (Navbar + Outlet + Footer)
+    Navbar/Navbar.jsx         # Top navigation
+    Footer/Footer.jsx         # Footer with subscribe form and links
+    Login/Login.jsx           # Login form (validation with react-hook-form)
+    Signup/Signup.jsx         # Signup form (same styling/validation)
+    Courses/Courses.jsx       # Courses list + basic cards
+  utils/CoursesObject.js      # Course data (image URLs + meta)
+  App.jsx                     # Routes
+  App.css                     # Global styles (Poppins font, container)
+```
+
+## Routes
+
+- `/` – Root layout
+- `/login` – Login form
+- `/signup` – Signup form
+- `/courses` – Courses grid/list
+
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start dev server
+npm run dev
+```
+
+## Notes
+
+- Images used by courses are imported in `src/utils/CoursesObject.js` to ensure bundler resolution.
+- For demo purposes, credentials may be saved to `localStorage` in form submit handlers — do not use this in production.

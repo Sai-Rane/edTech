@@ -1,0 +1,138 @@
+.login-wrp {
+    width: 100%;
+    max-width: 399px;
+    min-height: 420px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #ECEDEF;
+    border-radius: 22px;
+    margin-top: 70px;
+    padding: 28px 28px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  }
+  
+  .login-title {
+    margin: 8px 0 18px;
+    font-weight: 600;
+  }
+  
+  .login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    text-align: left;
+  }
+  
+  .form-field label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #222;
+  }
+  
+  .form-field input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background: #fff;
+    outline: none;
+    font-size: 14px;
+  }
+  
+  .form-field input:focus {
+    border-color: #c2f578;
+    box-shadow: 0 0 0 3px rgba(194, 245, 120, 0.35);
+  }
+  
+  .error-text {
+    color: #d32f2f;
+    font-size: 12px;
+    margin-top: 6px;
+  }
+  
+  .login-btn {
+    width: 100%;
+    background-color: #C2F578;
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.05s ease, filter 0.15s ease;
+  }
+  
+  .login-btn:hover {
+    filter: brightness(0.98);
+  }
+  
+  .login-btn:active {
+    transform: translateY(1px);
+  }
+  
+  .signup-cta {
+    margin-top: 16px;
+    font-size: 14px;
+    color: #333;
+    text-align: center;
+  }
+  
+  .signup-cta a {
+    color: #111;
+    font-weight: 600;
+    text-decoration: underline;
+  }
+  
+  /* Responsive tweaks */
+  @media (max-width: 480px) {
+    .login-wrp {
+      margin-top: 56px;
+      padding: 20px 16px 16px;
+      border-radius: 16px;
+    }
+  
+    .login-title {
+      margin: 4px 0 14px;
+      font-size: 20px;
+    }
+  
+    .login-form {
+      gap: 14px;
+    }
+  
+    .form-field label {
+      font-size: 13px;
+    }
+  
+    .form-field input {
+      padding: 10px 12px;
+      font-size: 14px;
+    }
+  
+    .login-btn {
+      padding: 10px 12px;
+      font-size: 15px;
+    }
+  
+    .signup-cta {
+      margin-top: 14px;
+      font-size: 13px;
+    }
+  }
+  
+  @media (min-width: 768px) {
+    .login-wrp {
+      max-width: 420px;
+      padding: 32px 32px 24px;
+    }
+  
+    .login-title {
+      font-size: 24px;
+    }
+  
+    .form-field input {
+      font-size: 15px;
+    }
+  }

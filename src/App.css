@@ -2,13 +2,20 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  background-color: #F5F5F5;
+}
+
+html {
+  font-family: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+}
+
+*, *::before, *::after {
+  font-family: inherit;
 }
 
 .main-wrp{
-  border: 1px solid #f36f6f;
   width: 100%;
   max-width: 1120px;
   margin: 0 auto;
   height: 100vh;
+  padding-top: 2rem;
 }
